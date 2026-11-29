@@ -12,4 +12,4 @@ There's no big goal or expectation behind it. I just wanted to make my own distr
 
 but if you do use it that would be cool
 
-Thanks for checking it out! 🚀
+Thanks for checking it out! 
