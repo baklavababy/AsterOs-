@@ -10,6 +10,6 @@ There's no big goal or expectation behind it. I just wanted to make my own distr
 
 **AsterOS is a personal project, not a finished product or a replacement for established Linux distributions.** It's something I'm making for fun, learning and the experience.
 
-but if you do use it that wwould be cool
+but if you do use it that would be cool
 
 Thanks for checking it out! 🚀
